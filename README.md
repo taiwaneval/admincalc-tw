@@ -27,7 +27,7 @@ This command clones the current commit into a temporary directory, creates a fre
 - `ban_checksum` covers the check-digit rule for the 8-digit business ID number (營利事業統一編號), as revised by the Ministry of Finance: the weighted digit sum must be divisible by 5 (previously 10). Questions ask whether a number is valid, the smallest valid last digit for a 7-digit prefix, or how many numbers in a list are valid. About half the questions have a different answer under the old rule.
 - `minguo_year` covers conversion between Minguo (ROC) years and Gregorian years (ROC year N = AD N + 1911) for ROC years 1 to 120: ROC to AD, AD to ROC, and the AD year of an ROC date.
 
-The admincalc-2026Q4 results cover 9 model targets. A target pairs a model with its serving setup (`model@quantization@hardware@mode`). For example, a 4-bit build on a local Mac is a different target from the same model served through an API.
+The admincalc-2026Q4 results cover 13 model targets. A target pairs a model with its serving setup (`model@quantization@hardware@mode`). For example, a 4-bit build on a local Mac is a different target from the same model served through an API.
 
 Notes on the targets in this release:
 
@@ -43,6 +43,7 @@ The work is organized in layers, and each layer is built only from the one befor
 | bronze | `bronze/<source_id>/` | The provenance record of each official source document: publisher, URL, retrieval time, license, and the sha256 of the file as fetched. |
 | silver | `silver/families/<id>/` | A rule family: `spec.yaml` (the rule in prose, with its source and scope), two independent implementations (`rule.py` and `rule.js`, cross-checked by `test_agreement.py`), question templates, the parameter sampler, and `hypotheses.py` (wrong rules that models are likely to apply, such as the pre-revision check-digit rule). |
 | gold | `gold/releases/<release>/public/` | Generated questions (`*.jsonl`) and a per-family manifest recording the sha256 of the spec, rule, templates, and sampler, the generator version, and the date the questions were generated for. |
+| gold | `gold/releases/<release>/sealed/` | Manifests of the private split: the sha256 of the questions, the public manifest they were checked against, and the overlap with the public split (zero). No salt and no questions. |
 | eval | `eval/tasks/rules_registry.py` | The [Inspect AI](https://inspect.aisi.org.uk/) task that runs a model on a question set and scores it. |
 | eval | `eval/scores/<release>/` | The score table: one row per target and question (`items.jsonl`) with the parsed integer answer, whether it was correct, and error attribution, plus one record per evaluation run (`runs.json`). It contains no model output text. The index is computed from this table. |
 | index | `index/<release>/` | Scores per target and family (`index.json`), per-question results (`items.csv`), and a data bundle for the website (`site-data/`). |
@@ -64,7 +65,8 @@ Both `eval/attribute_errors.py` (for raw logs) and `eval/score_table.py` (for th
 ## Limitations
 
 - This release has 2 rule families. It measures a narrow procedural skill, not general knowledge of Taiwan's administration.
-- Only the public split is released. A private split, generated with a secret salt, is kept to detect overfitting and is not published.
+- Only the public split is released. A private split, generated with a secret salt and sharing no parameters with the public split, is kept to detect overfitting and is not published. It was sealed on 2026-11-29, after the public release; `gold/releases/admincalc-2026Q4/sealed/` holds its manifests, including the sha256 of each family's private questions. No private-split scores are published yet.
+- The private split of `minguo_year` has no year-only questions on the anchor years the public split asks (ROC years 1, 38, 78, 89, 99, 100, and 120), because those questions would repeat public ones. Date questions on those years remain, with different dates.
 - Each target ran once per family, so this release has no figures for run-to-run variance.
 - Error attribution reflects numerical agreement with a wrong rule, not the model's reasoning.
 - The rules model the source documents for evaluation purposes only. A correct score does not mean a model's answers are reliable for real filings.

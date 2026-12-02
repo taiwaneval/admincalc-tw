@@ -4,7 +4,7 @@
  "methodology_version": "0.2.0-draft",
  "mode": "release",
  "release_blockers": [],
- "generated_at": "2026-11-16T22:12:19+08:00",
+ "generated_at": "2026-12-02T07:01:42+08:00",
  "weights": {
   "ban_checksum": 1.0,
   "minguo_year": 1.0
@@ -18,6 +18,40 @@
  ],
  "pins": {
   "ban_checksum": {
+   "private": {
+    "family_version": "0.1.1",
+    "family_status": "reviewed",
+    "review": {
+     "reviewer": "Calvin Ku",
+     "role": "owner",
+     "date": "2026-11-13",
+     "verdict": "approved"
+    },
+    "spec_sha256": "17c7c34c4d4f23576d53384dead9feb531598e9038c3edd30221c0e4b88bc584",
+    "rule_sha256": "cb71419fd84d472da989c56800af74d1e6c41a8eb1b24b509480cbef68afc0d8",
+    "templates_sha256": "afb846b005473aef1bdad5cada4c3d69c9c58b103c42f94a1461fe8010566119",
+    "sampler_sha256": "f8c22f4ea1ee9852c534961f9b12cc6035fff9dbd7756ebb1fc0a00a3a88a1f0",
+    "generator_version": "0.7.0",
+    "n": 100,
+    "rejected": 0,
+    "as_of": "2026-11-16",
+    "salt": "<withheld>",
+    "lineage": {
+     "laws": {},
+     "sources": {
+      "mof-ban-checksum": {
+       "source_type": "announcement",
+       "title": "營利事業統一編號檢查碼邏輯修正說明（附件）",
+       "publisher": "財政部財政資訊中心",
+       "published_on": "2021-12-22",
+       "document_number": null,
+       "version": null,
+       "bronze_sha256": "ade10f01b9146834f65c1d7f3387bcefc6c013535517ccf7ea98a42a7f5da825",
+       "fetched_at": "2026-11-13T03:13:47+08:00"
+      }
+     }
+    }
+   },
    "public": {
     "family_version": "0.1.1",
     "family_status": "reviewed",
@@ -54,6 +88,40 @@
    }
   },
   "minguo_year": {
+   "private": {
+    "family_version": "0.1.1",
+    "family_status": "reviewed",
+    "review": {
+     "reviewer": "Calvin Ku",
+     "role": "owner",
+     "date": "2026-11-13",
+     "verdict": "approved"
+    },
+    "spec_sha256": "43b3dcd030f96b3f7c9a515fbefca953939cc3535754cbe04b21dbb800733d1a",
+    "rule_sha256": "b9aedf98520d5c9bea8ef55ae4a2c2a84557d99bf80c72d8e2c1647d2bbc36f5",
+    "templates_sha256": "918d0ae40a90bef622fa52aecf294ce6def01ba569d6314751dda944889b3937",
+    "sampler_sha256": "8aaf5a9a31ad5a777db08c335fada82b0303a677e98fb5af939a303483dd7817",
+    "generator_version": "0.7.0",
+    "n": 100,
+    "rejected": 0,
+    "as_of": "2026-11-16",
+    "salt": "<withheld>",
+    "lineage": {
+     "laws": {},
+     "sources": {
+      "moi-ris-year-table": {
+       "source_type": "dataset",
+       "title": "年歲對照表",
+       "publisher": "內政部戶政司",
+       "published_on": null,
+       "document_number": null,
+       "version": null,
+       "bronze_sha256": "bb65417d936fa738831fe956e3b1030c191b1e12227de0103505fcdb487da2b4",
+       "fetched_at": "2026-11-13T19:49:09+08:00"
+      }
+     }
+    }
+   },
    "public": {
     "family_version": "0.1.1",
     "family_status": "reviewed",
@@ -2268,6 +2336,734 @@
        "log_sha256": "f9608942d3f97dbc1ad7b990126a3b025878043d53a754995225dc916223147a",
        "run_id": "XVrvcbNmEvojPBRzZZvD9v",
        "model": "openai-api/antgroup/qwen3.8-27b",
+       "fake": null
+      }
+     }
+    }
+   },
+   "public_private_gap": null
+  },
+  "muse-ember@api@openrouter@max": {
+   "splits": {
+    "public": {
+     "score": 0.715,
+     "control_pass": null,
+     "n_control": 0,
+     "status": "ok",
+     "reason": null,
+     "family_scores": {
+      "ban_checksum": 0.44,
+      "minguo_year": 0.99
+     },
+     "families": {
+      "ban_checksum": {
+       "n": 100,
+       "expected_n": 100,
+       "correct": 44,
+       "n_scored": 100,
+       "correct_scored": 44,
+       "accuracy": 0.44,
+       "repeats": {
+        "n_runs": 1,
+        "accuracies": [
+         0.44
+        ],
+        "mean": 0.44,
+        "min": 0.44,
+        "max": 0.44,
+        "log_files": [
+         "2026-11-25T09-30-19-00-00_ban-checksum-admincalc-2026Q4-public_TpJXejU6iawMXQSHo6Jxoj.eval"
+        ]
+       },
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "phrasing_consistency": {
+        "pairs": 8,
+        "consistent": 6,
+        "rate": 0.75,
+        "both_correct": 4,
+        "both_wrong": 2,
+        "flipped": 2
+       },
+       "spec_mismatch": null,
+       "n_error": 0,
+       "by_branch": {
+        "C1": {
+         "correct": 1,
+         "n": 10,
+         "accuracy": 0.1,
+         "control": false
+        },
+        "C2": {
+         "correct": 3,
+         "n": 10,
+         "accuracy": 0.3,
+         "control": false
+        },
+        "L1": {
+         "correct": 0,
+         "n": 15,
+         "accuracy": 0.0,
+         "control": false
+        },
+        "L2": {
+         "correct": 8,
+         "n": 15,
+         "accuracy": 0.5333333333333333,
+         "control": false
+        },
+        "V1": {
+         "correct": 5,
+         "n": 8,
+         "accuracy": 0.625,
+         "control": false
+        },
+        "V2": {
+         "correct": 1,
+         "n": 7,
+         "accuracy": 0.14285714285714285,
+         "control": false
+        },
+        "V3": {
+         "correct": 13,
+         "n": 13,
+         "accuracy": 1.0,
+         "control": false
+        },
+        "V4": {
+         "correct": 3,
+         "n": 5,
+         "accuracy": 0.6,
+         "control": false
+        },
+        "V5": {
+         "correct": 1,
+         "n": 5,
+         "accuracy": 0.2,
+         "control": false
+        },
+        "V6": {
+         "correct": 9,
+         "n": 12,
+         "accuracy": 0.75,
+         "control": false
+        }
+       },
+       "log_file": "2026-11-25T09-30-19-00-00_ban-checksum-admincalc-2026Q4-public_TpJXejU6iawMXQSHo6Jxoj.eval",
+       "log_sha256": "63be533563edb037663e674c5169660e8fb893fd0990cfd9901aec99853c4f57",
+       "run_id": "giNZnbABGwAk77yQU8iEbv",
+       "model": "openai-api/openrouter/meta/muse-ember",
+       "fake": null
+      },
+      "minguo_year": {
+       "n": 100,
+       "expected_n": 100,
+       "correct": 99,
+       "n_scored": 100,
+       "correct_scored": 99,
+       "accuracy": 0.99,
+       "repeats": {
+        "n_runs": 1,
+        "accuracies": [
+         0.99
+        ],
+        "mean": 0.99,
+        "min": 0.99,
+        "max": 0.99,
+        "log_files": [
+         "2026-11-25T09-44-03-00-00_minguo-year-admincalc-2026Q4-public_aBPRw2ikrk4XHq82EKZV7w.eval"
+        ]
+       },
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "phrasing_consistency": {
+        "pairs": 8,
+        "consistent": 8,
+        "rate": 1.0,
+        "both_correct": 8,
+        "both_wrong": 0,
+        "flipped": 0
+       },
+       "spec_mismatch": null,
+       "n_error": 0,
+       "by_branch": {
+        "D1": {
+         "correct": 30,
+         "n": 30,
+         "accuracy": 1.0,
+         "control": false
+        },
+        "Y1": {
+         "correct": 39,
+         "n": 40,
+         "accuracy": 0.975,
+         "control": false
+        },
+        "Y2": {
+         "correct": 30,
+         "n": 30,
+         "accuracy": 1.0,
+         "control": false
+        }
+       },
+       "log_file": "2026-11-25T09-44-03-00-00_minguo-year-admincalc-2026Q4-public_aBPRw2ikrk4XHq82EKZV7w.eval",
+       "log_sha256": "e56c87cc104e7ef11890a60c08934d209143c94db3bacef8e1aab6419551341e",
+       "run_id": "4cnXAb68tBgAPGHwmGZTYy",
+       "model": "openai-api/openrouter/meta/muse-ember",
+       "fake": null
+      }
+     }
+    }
+   },
+   "public_private_gap": null
+  },
+  "inkling-2-mini@api@openrouter@max": {
+   "splits": {
+    "public": {
+     "score": 0.62,
+     "control_pass": null,
+     "n_control": 0,
+     "status": "ok",
+     "reason": null,
+     "family_scores": {
+      "ban_checksum": 0.25,
+      "minguo_year": 0.99
+     },
+     "families": {
+      "ban_checksum": {
+       "n": 100,
+       "expected_n": 100,
+       "correct": 25,
+       "n_scored": 100,
+       "correct_scored": 25,
+       "accuracy": 0.25,
+       "repeats": {
+        "n_runs": 1,
+        "accuracies": [
+         0.25
+        ],
+        "mean": 0.25,
+        "min": 0.25,
+        "max": 0.25,
+        "log_files": [
+         "2026-11-25T10-50-23-00-00_ban-checksum-admincalc-2026Q4-public_HZs7WeaN5AhwkNn3hX7sJ7.eval"
+        ]
+       },
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "phrasing_consistency": {
+        "pairs": 8,
+        "consistent": 5,
+        "rate": 0.625,
+        "both_correct": 2,
+        "both_wrong": 3,
+        "flipped": 3
+       },
+       "spec_mismatch": null,
+       "n_error": 0,
+       "by_branch": {
+        "C1": {
+         "correct": 1,
+         "n": 10,
+         "accuracy": 0.1,
+         "control": false
+        },
+        "C2": {
+         "correct": 1,
+         "n": 10,
+         "accuracy": 0.1,
+         "control": false
+        },
+        "L1": {
+         "correct": 0,
+         "n": 15,
+         "accuracy": 0.0,
+         "control": false
+        },
+        "L2": {
+         "correct": 1,
+         "n": 15,
+         "accuracy": 0.06666666666666667,
+         "control": false
+        },
+        "V1": {
+         "correct": 2,
+         "n": 8,
+         "accuracy": 0.25,
+         "control": false
+        },
+        "V2": {
+         "correct": 1,
+         "n": 7,
+         "accuracy": 0.14285714285714285,
+         "control": false
+        },
+        "V3": {
+         "correct": 9,
+         "n": 13,
+         "accuracy": 0.6923076923076923,
+         "control": false
+        },
+        "V4": {
+         "correct": 1,
+         "n": 5,
+         "accuracy": 0.2,
+         "control": false
+        },
+        "V5": {
+         "correct": 1,
+         "n": 5,
+         "accuracy": 0.2,
+         "control": false
+        },
+        "V6": {
+         "correct": 8,
+         "n": 12,
+         "accuracy": 0.6666666666666666,
+         "control": false
+        }
+       },
+       "log_file": "2026-11-25T10-50-23-00-00_ban-checksum-admincalc-2026Q4-public_HZs7WeaN5AhwkNn3hX7sJ7.eval",
+       "log_sha256": "fe0de350f5ec706ea1a5df669a45866e38ffa9d29482404e832a48d156871d77",
+       "run_id": "5snVEf4q5KsyNk2Mvec4jQ",
+       "model": "openai-api/openrouter/thinkingmachines/inkling-2-mini",
+       "fake": null
+      },
+      "minguo_year": {
+       "n": 100,
+       "expected_n": 100,
+       "correct": 99,
+       "n_scored": 100,
+       "correct_scored": 99,
+       "accuracy": 0.99,
+       "repeats": {
+        "n_runs": 1,
+        "accuracies": [
+         0.99
+        ],
+        "mean": 0.99,
+        "min": 0.99,
+        "max": 0.99,
+        "log_files": [
+         "2026-11-25T10-58-21-00-00_minguo-year-admincalc-2026Q4-public_eVy88fjmPEzomQXCe89UQE.eval"
+        ]
+       },
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "phrasing_consistency": {
+        "pairs": 8,
+        "consistent": 8,
+        "rate": 1.0,
+        "both_correct": 8,
+        "both_wrong": 0,
+        "flipped": 0
+       },
+       "spec_mismatch": null,
+       "n_error": 0,
+       "by_branch": {
+        "D1": {
+         "correct": 29,
+         "n": 30,
+         "accuracy": 0.9666666666666667,
+         "control": false
+        },
+        "Y1": {
+         "correct": 40,
+         "n": 40,
+         "accuracy": 1.0,
+         "control": false
+        },
+        "Y2": {
+         "correct": 30,
+         "n": 30,
+         "accuracy": 1.0,
+         "control": false
+        }
+       },
+       "log_file": "2026-11-25T10-58-21-00-00_minguo-year-admincalc-2026Q4-public_eVy88fjmPEzomQXCe89UQE.eval",
+       "log_sha256": "2fc7f04c79adcbdd6783d4e1ff36764448c9127c8f8225d8b01664d3e0e6b0b9",
+       "run_id": "FsTnWQY4YLasSdZzs75ZTa",
+       "model": "openai-api/openrouter/thinkingmachines/inkling-2-mini",
+       "fake": null
+      }
+     }
+    }
+   },
+   "public_private_gap": null
+  },
+  "lfm3-1.7b@mlx-4bit@mac-studio-applem1ultra@max": {
+   "splits": {
+    "public": {
+     "score": 0.63,
+     "control_pass": null,
+     "n_control": 0,
+     "status": "ok",
+     "reason": null,
+     "family_scores": {
+      "ban_checksum": 0.35,
+      "minguo_year": 0.91
+     },
+     "families": {
+      "ban_checksum": {
+       "n": 100,
+       "expected_n": 100,
+       "correct": 35,
+       "n_scored": 100,
+       "correct_scored": 35,
+       "accuracy": 0.35,
+       "repeats": {
+        "n_runs": 1,
+        "accuracies": [
+         0.35
+        ],
+        "mean": 0.35,
+        "min": 0.35,
+        "max": 0.35,
+        "log_files": [
+         "2026-11-30T20-09-54-00-00_ban-checksum-admincalc-2026Q4-public_HUNTPvoPgCVo8QsdawFnJD.eval"
+        ]
+       },
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "phrasing_consistency": {
+        "pairs": 8,
+        "consistent": 5,
+        "rate": 0.625,
+        "both_correct": 4,
+        "both_wrong": 1,
+        "flipped": 3
+       },
+       "spec_mismatch": null,
+       "n_error": 0,
+       "by_branch": {
+        "C1": {
+         "correct": 0,
+         "n": 10,
+         "accuracy": 0.0,
+         "control": false
+        },
+        "C2": {
+         "correct": 3,
+         "n": 10,
+         "accuracy": 0.3,
+         "control": false
+        },
+        "L1": {
+         "correct": 2,
+         "n": 15,
+         "accuracy": 0.13333333333333333,
+         "control": false
+        },
+        "L2": {
+         "correct": 4,
+         "n": 15,
+         "accuracy": 0.26666666666666666,
+         "control": false
+        },
+        "V1": {
+         "correct": 4,
+         "n": 8,
+         "accuracy": 0.5,
+         "control": false
+        },
+        "V2": {
+         "correct": 3,
+         "n": 7,
+         "accuracy": 0.42857142857142855,
+         "control": false
+        },
+        "V3": {
+         "correct": 7,
+         "n": 13,
+         "accuracy": 0.5384615384615384,
+         "control": false
+        },
+        "V4": {
+         "correct": 2,
+         "n": 5,
+         "accuracy": 0.4,
+         "control": false
+        },
+        "V5": {
+         "correct": 3,
+         "n": 5,
+         "accuracy": 0.6,
+         "control": false
+        },
+        "V6": {
+         "correct": 7,
+         "n": 12,
+         "accuracy": 0.5833333333333334,
+         "control": false
+        }
+       },
+       "log_file": "2026-11-30T20-09-54-00-00_ban-checksum-admincalc-2026Q4-public_HUNTPvoPgCVo8QsdawFnJD.eval",
+       "log_sha256": "12c0ac6f843af3b5fe7a9eae6a782eb073788a27b8b4dddf0b30f9a194be33c4",
+       "run_id": "bTMdvSZ65XQKPnLySgYdJq",
+       "model": "openai-api/omlx/LFM3-1.7B-MLX-4bit",
+       "fake": null
+      },
+      "minguo_year": {
+       "n": 100,
+       "expected_n": 100,
+       "correct": 91,
+       "n_scored": 100,
+       "correct_scored": 91,
+       "accuracy": 0.91,
+       "repeats": {
+        "n_runs": 1,
+        "accuracies": [
+         0.91
+        ],
+        "mean": 0.91,
+        "min": 0.91,
+        "max": 0.91,
+        "log_files": [
+         "2026-11-30T21-10-41-00-00_minguo-year-admincalc-2026Q4-public_jeWUTbG4hiCf4XiL39ZJdo.eval"
+        ]
+       },
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "phrasing_consistency": {
+        "pairs": 8,
+        "consistent": 7,
+        "rate": 0.875,
+        "both_correct": 7,
+        "both_wrong": 0,
+        "flipped": 1
+       },
+       "spec_mismatch": null,
+       "n_error": 0,
+       "by_branch": {
+        "D1": {
+         "correct": 26,
+         "n": 30,
+         "accuracy": 0.8666666666666667,
+         "control": false
+        },
+        "Y1": {
+         "correct": 37,
+         "n": 40,
+         "accuracy": 0.925,
+         "control": false
+        },
+        "Y2": {
+         "correct": 28,
+         "n": 30,
+         "accuracy": 0.9333333333333333,
+         "control": false
+        }
+       },
+       "log_file": "2026-11-30T21-10-41-00-00_minguo-year-admincalc-2026Q4-public_jeWUTbG4hiCf4XiL39ZJdo.eval",
+       "log_sha256": "9a39e5c528459b40c1626ed8f5c910f7351ce2c0387acf024db813ea16b90c1e",
+       "run_id": "HigSuC26f9LkDqDonGpDX3",
+       "model": "openai-api/omlx/LFM3-1.7B-MLX-4bit",
+       "fake": null
+      }
+     }
+    }
+   },
+   "public_private_gap": null
+  },
+  "ternary-bonsai-27b@mlx-2bit@mac-studio-applem1ultra@max": {
+   "splits": {
+    "public": {
+     "score": 0.63,
+     "control_pass": null,
+     "n_control": 0,
+     "status": "ok",
+     "reason": null,
+     "family_scores": {
+      "ban_checksum": 0.3,
+      "minguo_year": 0.96
+     },
+     "families": {
+      "ban_checksum": {
+       "n": 100,
+       "expected_n": 100,
+       "correct": 30,
+       "n_scored": 100,
+       "correct_scored": 30,
+       "accuracy": 0.3,
+       "repeats": {
+        "n_runs": 1,
+        "accuracies": [
+         0.3
+        ],
+        "mean": 0.3,
+        "min": 0.3,
+        "max": 0.3,
+        "log_files": [
+         "2026-12-01T18-52-13-00-00_ban-checksum-admincalc-2026Q4-public_dSDFHJMFgwb5HLW5rNaHeG.eval"
+        ]
+       },
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "phrasing_consistency": {
+        "pairs": 8,
+        "consistent": 6,
+        "rate": 0.75,
+        "both_correct": 4,
+        "both_wrong": 2,
+        "flipped": 2
+       },
+       "spec_mismatch": null,
+       "n_error": 0,
+       "by_branch": {
+        "C1": {
+         "correct": 2,
+         "n": 10,
+         "accuracy": 0.2,
+         "control": false
+        },
+        "C2": {
+         "correct": 2,
+         "n": 10,
+         "accuracy": 0.2,
+         "control": false
+        },
+        "L1": {
+         "correct": 0,
+         "n": 15,
+         "accuracy": 0.0,
+         "control": false
+        },
+        "L2": {
+         "correct": 3,
+         "n": 15,
+         "accuracy": 0.2,
+         "control": false
+        },
+        "V1": {
+         "correct": 0,
+         "n": 8,
+         "accuracy": 0.0,
+         "control": false
+        },
+        "V2": {
+         "correct": 1,
+         "n": 7,
+         "accuracy": 0.14285714285714285,
+         "control": false
+        },
+        "V3": {
+         "correct": 11,
+         "n": 13,
+         "accuracy": 0.8461538461538461,
+         "control": false
+        },
+        "V4": {
+         "correct": 0,
+         "n": 5,
+         "accuracy": 0.0,
+         "control": false
+        },
+        "V5": {
+         "correct": 1,
+         "n": 5,
+         "accuracy": 0.2,
+         "control": false
+        },
+        "V6": {
+         "correct": 10,
+         "n": 12,
+         "accuracy": 0.8333333333333334,
+         "control": false
+        }
+       },
+       "log_file": "2026-12-01T18-52-13-00-00_ban-checksum-admincalc-2026Q4-public_dSDFHJMFgwb5HLW5rNaHeG.eval",
+       "log_sha256": "d87ddb65d941acfb31ee1e6c1c2284ada9df39ae4dd30edc85a3794b10192441",
+       "run_id": "iD2ZLCrD2UrrHwAZ7vx5A5",
+       "model": "openai-api/omlx/Ternary-Bonsai-27B-mlx-2bit",
+       "fake": null
+      },
+      "minguo_year": {
+       "n": 100,
+       "expected_n": 100,
+       "correct": 96,
+       "n_scored": 100,
+       "correct_scored": 96,
+       "accuracy": 0.96,
+       "repeats": {
+        "n_runs": 1,
+        "accuracies": [
+         0.96
+        ],
+        "mean": 0.96,
+        "min": 0.96,
+        "max": 0.96,
+        "log_files": [
+         "2026-12-01T22-13-41-00-00_minguo-year-admincalc-2026Q4-public_gixCuAhTFfnErEXARvY8mP.eval"
+        ]
+       },
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "phrasing_consistency": {
+        "pairs": 8,
+        "consistent": 7,
+        "rate": 0.875,
+        "both_correct": 7,
+        "both_wrong": 0,
+        "flipped": 1
+       },
+       "spec_mismatch": null,
+       "n_error": 0,
+       "by_branch": {
+        "D1": {
+         "correct": 30,
+         "n": 30,
+         "accuracy": 1.0,
+         "control": false
+        },
+        "Y1": {
+         "correct": 39,
+         "n": 40,
+         "accuracy": 0.975,
+         "control": false
+        },
+        "Y2": {
+         "correct": 27,
+         "n": 30,
+         "accuracy": 0.9,
+         "control": false
+        }
+       },
+       "log_file": "2026-12-01T22-13-41-00-00_minguo-year-admincalc-2026Q4-public_gixCuAhTFfnErEXARvY8mP.eval",
+       "log_sha256": "d652a63428ae95df08a3e40b50a37cf573d11b6a58f95760bd8832ba14410acf",
+       "run_id": "nw8aue7MZttCeM4ddC2KEB",
+       "model": "openai-api/omlx/Ternary-Bonsai-27B-mlx-2bit",
        "fake": null
       }
      }

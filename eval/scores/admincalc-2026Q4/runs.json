@@ -616,6 +616,206 @@
     }
    ],
    "n_items": 100
+  },
+  {
+   "log_file": "2026-11-25T09-30-19-00-00_ban-checksum-admincalc-2026Q4-public_TpJXejU6iawMXQSHo6Jxoj.eval",
+   "log_sha256": "63be533563edb037663e674c5169660e8fb893fd0990cfd9901aec99853c4f57",
+   "log_status": "success",
+   "run_id": "giNZnbABGwAk77yQU8iEbv",
+   "created": "2026-11-25T09:30:19+00:00",
+   "model": "openai-api/openrouter/meta/muse-ember",
+   "evaluation_target": "muse-ember@api@openrouter@max",
+   "family": "ban_checksum",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "max_openrouter",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "17c7c34c4d4f23576d53384dead9feb531598e9038c3edd30221c0e4b88bc584",
+     "rule_sha256": "cb71419fd84d472da989c56800af74d1e6c41a8eb1b24b509480cbef68afc0d8",
+     "templates_sha256": "afb846b005473aef1bdad5cada4c3d69c9c58b103c42f94a1461fe8010566119",
+     "sampler_sha256": "f8c22f4ea1ee9852c534961f9b12cc6035fff9dbd7756ebb1fc0a00a3a88a1f0",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-11-25T09-44-03-00-00_minguo-year-admincalc-2026Q4-public_aBPRw2ikrk4XHq82EKZV7w.eval",
+   "log_sha256": "e56c87cc104e7ef11890a60c08934d209143c94db3bacef8e1aab6419551341e",
+   "log_status": "success",
+   "run_id": "4cnXAb68tBgAPGHwmGZTYy",
+   "created": "2026-11-25T09:44:03+00:00",
+   "model": "openai-api/openrouter/meta/muse-ember",
+   "evaluation_target": "muse-ember@api@openrouter@max",
+   "family": "minguo_year",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "max_openrouter",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "43b3dcd030f96b3f7c9a515fbefca953939cc3535754cbe04b21dbb800733d1a",
+     "rule_sha256": "b9aedf98520d5c9bea8ef55ae4a2c2a84557d99bf80c72d8e2c1647d2bbc36f5",
+     "templates_sha256": "918d0ae40a90bef622fa52aecf294ce6def01ba569d6314751dda944889b3937",
+     "sampler_sha256": "8aaf5a9a31ad5a777db08c335fada82b0303a677e98fb5af939a303483dd7817",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-11-25T10-50-23-00-00_ban-checksum-admincalc-2026Q4-public_HZs7WeaN5AhwkNn3hX7sJ7.eval",
+   "log_sha256": "fe0de350f5ec706ea1a5df669a45866e38ffa9d29482404e832a48d156871d77",
+   "log_status": "success",
+   "run_id": "5snVEf4q5KsyNk2Mvec4jQ",
+   "created": "2026-11-25T10:50:23+00:00",
+   "model": "openai-api/openrouter/thinkingmachines/inkling-2-mini",
+   "evaluation_target": "inkling-2-mini@api@openrouter@max",
+   "family": "ban_checksum",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "max_openrouter",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "17c7c34c4d4f23576d53384dead9feb531598e9038c3edd30221c0e4b88bc584",
+     "rule_sha256": "cb71419fd84d472da989c56800af74d1e6c41a8eb1b24b509480cbef68afc0d8",
+     "templates_sha256": "afb846b005473aef1bdad5cada4c3d69c9c58b103c42f94a1461fe8010566119",
+     "sampler_sha256": "f8c22f4ea1ee9852c534961f9b12cc6035fff9dbd7756ebb1fc0a00a3a88a1f0",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-11-25T10-58-21-00-00_minguo-year-admincalc-2026Q4-public_eVy88fjmPEzomQXCe89UQE.eval",
+   "log_sha256": "2fc7f04c79adcbdd6783d4e1ff36764448c9127c8f8225d8b01664d3e0e6b0b9",
+   "log_status": "success",
+   "run_id": "FsTnWQY4YLasSdZzs75ZTa",
+   "created": "2026-11-25T10:58:21+00:00",
+   "model": "openai-api/openrouter/thinkingmachines/inkling-2-mini",
+   "evaluation_target": "inkling-2-mini@api@openrouter@max",
+   "family": "minguo_year",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "max_openrouter",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "43b3dcd030f96b3f7c9a515fbefca953939cc3535754cbe04b21dbb800733d1a",
+     "rule_sha256": "b9aedf98520d5c9bea8ef55ae4a2c2a84557d99bf80c72d8e2c1647d2bbc36f5",
+     "templates_sha256": "918d0ae40a90bef622fa52aecf294ce6def01ba569d6314751dda944889b3937",
+     "sampler_sha256": "8aaf5a9a31ad5a777db08c335fada82b0303a677e98fb5af939a303483dd7817",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-11-30T20-09-54-00-00_ban-checksum-admincalc-2026Q4-public_HUNTPvoPgCVo8QsdawFnJD.eval",
+   "log_sha256": "12c0ac6f843af3b5fe7a9eae6a782eb073788a27b8b4dddf0b30f9a194be33c4",
+   "log_status": "success",
+   "run_id": "bTMdvSZ65XQKPnLySgYdJq",
+   "created": "2026-11-30T20:09:54+00:00",
+   "model": "openai-api/omlx/LFM3-1.7B-MLX-4bit",
+   "evaluation_target": "lfm3-1.7b@mlx-4bit@mac-studio-applem1ultra@max",
+   "family": "ban_checksum",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "enable",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "17c7c34c4d4f23576d53384dead9feb531598e9038c3edd30221c0e4b88bc584",
+     "rule_sha256": "cb71419fd84d472da989c56800af74d1e6c41a8eb1b24b509480cbef68afc0d8",
+     "templates_sha256": "afb846b005473aef1bdad5cada4c3d69c9c58b103c42f94a1461fe8010566119",
+     "sampler_sha256": "f8c22f4ea1ee9852c534961f9b12cc6035fff9dbd7756ebb1fc0a00a3a88a1f0",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-11-30T21-10-41-00-00_minguo-year-admincalc-2026Q4-public_jeWUTbG4hiCf4XiL39ZJdo.eval",
+   "log_sha256": "9a39e5c528459b40c1626ed8f5c910f7351ce2c0387acf024db813ea16b90c1e",
+   "log_status": "success",
+   "run_id": "HigSuC26f9LkDqDonGpDX3",
+   "created": "2026-11-30T21:10:41+00:00",
+   "model": "openai-api/omlx/LFM3-1.7B-MLX-4bit",
+   "evaluation_target": "lfm3-1.7b@mlx-4bit@mac-studio-applem1ultra@max",
+   "family": "minguo_year",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "enable",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "43b3dcd030f96b3f7c9a515fbefca953939cc3535754cbe04b21dbb800733d1a",
+     "rule_sha256": "b9aedf98520d5c9bea8ef55ae4a2c2a84557d99bf80c72d8e2c1647d2bbc36f5",
+     "templates_sha256": "918d0ae40a90bef622fa52aecf294ce6def01ba569d6314751dda944889b3937",
+     "sampler_sha256": "8aaf5a9a31ad5a777db08c335fada82b0303a677e98fb5af939a303483dd7817",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-12-01T18-52-13-00-00_ban-checksum-admincalc-2026Q4-public_dSDFHJMFgwb5HLW5rNaHeG.eval",
+   "log_sha256": "d87ddb65d941acfb31ee1e6c1c2284ada9df39ae4dd30edc85a3794b10192441",
+   "log_status": "success",
+   "run_id": "iD2ZLCrD2UrrHwAZ7vx5A5",
+   "created": "2026-12-01T18:52:13+00:00",
+   "model": "openai-api/omlx/Ternary-Bonsai-27B-mlx-2bit",
+   "evaluation_target": "ternary-bonsai-27b@mlx-2bit@mac-studio-applem1ultra@max",
+   "family": "ban_checksum",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "enable",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "17c7c34c4d4f23576d53384dead9feb531598e9038c3edd30221c0e4b88bc584",
+     "rule_sha256": "cb71419fd84d472da989c56800af74d1e6c41a8eb1b24b509480cbef68afc0d8",
+     "templates_sha256": "afb846b005473aef1bdad5cada4c3d69c9c58b103c42f94a1461fe8010566119",
+     "sampler_sha256": "f8c22f4ea1ee9852c534961f9b12cc6035fff9dbd7756ebb1fc0a00a3a88a1f0",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-12-01T22-13-41-00-00_minguo-year-admincalc-2026Q4-public_gixCuAhTFfnErEXARvY8mP.eval",
+   "log_sha256": "d652a63428ae95df08a3e40b50a37cf573d11b6a58f95760bd8832ba14410acf",
+   "log_status": "success",
+   "run_id": "nw8aue7MZttCeM4ddC2KEB",
+   "created": "2026-12-01T22:13:41+00:00",
+   "model": "openai-api/omlx/Ternary-Bonsai-27B-mlx-2bit",
+   "evaluation_target": "ternary-bonsai-27b@mlx-2bit@mac-studio-applem1ultra@max",
+   "family": "minguo_year",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "enable",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "43b3dcd030f96b3f7c9a515fbefca953939cc3535754cbe04b21dbb800733d1a",
+     "rule_sha256": "b9aedf98520d5c9bea8ef55ae4a2c2a84557d99bf80c72d8e2c1647d2bbc36f5",
+     "templates_sha256": "918d0ae40a90bef622fa52aecf294ce6def01ba569d6314751dda944889b3937",
+     "sampler_sha256": "8aaf5a9a31ad5a777db08c335fada82b0303a677e98fb5af939a303483dd7817",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
   }
  ]
 }

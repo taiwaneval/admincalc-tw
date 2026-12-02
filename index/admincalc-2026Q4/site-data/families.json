@@ -576,7 +576,21 @@
      }
     }
    },
-   "private_set": null
+   "private_set": {
+    "manifest_path": "gold/releases/admincalc-2026Q4/sealed/ban_checksum.manifest.json",
+    "manifest_sha256": "d448acce5ac1888332d5c7314c1ba33506eb12f273272e09b7abb5198d1c66ab",
+    "items_sha256": "4ffc84e9246077fbdd023b9060010366866cca4ee4eed18d1e6ca64be9e12f6c",
+    "n": 100,
+    "as_of": "2026-11-16",
+    "generator_version": "0.7.0",
+    "public_manifest_sha256": "6053e0324c1fc089bfb1ec477b6828e2636489efb43f634153335b186f469b41",
+    "public_overlap": {
+     "params": 0,
+     "prompts": 0
+    },
+    "public_collisions_dropped": 0,
+    "matches_public_set": true
+   }
   },
   {
    "id": "minguo_year",
@@ -1096,7 +1110,21 @@
      }
     }
    },
-   "private_set": null
+   "private_set": {
+    "manifest_path": "gold/releases/admincalc-2026Q4/sealed/minguo_year.manifest.json",
+    "manifest_sha256": "6c7e1932fb1f21dedb58baccd28c45592b286424ee397f0a1cc6f9e798c0c202",
+    "items_sha256": "9d11c72c9f948a026b992d6946b4654b27c9040d3ee560023e6d7dc66f034f86",
+    "n": 100,
+    "as_of": "2026-11-16",
+    "generator_version": "0.7.0",
+    "public_manifest_sha256": "06fef3482f572e8f80a36117478c6a82fd6c2637f215cbcae9efdbe5749a9b88",
+    "public_overlap": {
+     "params": 0,
+     "prompts": 0
+    },
+    "public_collisions_dropped": 30,
+    "matches_public_set": true
+   }
   }
  ]
 }
