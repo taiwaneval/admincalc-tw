@@ -27,7 +27,7 @@ This command clones the current commit into a temporary directory, creates a fre
 - `ban_checksum` covers the check-digit rule for the 8-digit business ID number (營利事業統一編號), as revised by the Ministry of Finance: the weighted digit sum must be divisible by 5 (previously 10). Questions ask whether a number is valid, the smallest valid last digit for a 7-digit prefix, or how many numbers in a list are valid. About half the questions have a different answer under the old rule.
 - `minguo_year` covers conversion between Minguo (ROC) years and Gregorian years (ROC year N = AD N + 1911) for ROC years 1 to 120: ROC to AD, AD to ROC, and the AD year of an ROC date.
 
-The admincalc-2026Q4 results cover 16 model targets. A target pairs a model with its serving setup (`model@quantization@hardware@mode`). For example, a 4-bit build on a local Mac is a different target from the same model served through an API.
+The admincalc-2026Q4 results cover 15 model targets. A target pairs a model with its serving setup (`model@quantization@hardware@mode`). For example, a 4-bit build on a local Mac is a different target from the same model served through an API.
 
 Notes on the targets in this release:
 
