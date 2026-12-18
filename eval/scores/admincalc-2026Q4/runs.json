@@ -916,6 +916,106 @@
     }
    ],
    "n_items": 100
+  },
+  {
+   "log_file": "2026-12-17T17-44-03-00-00_ban-checksum-admincalc-2026Q4-public_iZuZq5FMRTRz3EXpnqba9x.eval",
+   "log_sha256": "b2f8cbeb93f7738f67957aed2173ee737fec14e1aa4885edac32cbcfb8b23144",
+   "log_status": "success",
+   "run_id": "ccDWoa5Fh9LoiV8N96mj4R",
+   "created": "2026-12-17T17:44:03+00:00",
+   "model": "openai-api/opencode/deepseek-v4.1-flash",
+   "evaluation_target": "deepseek-v4.1-flash-1214@api@opencode@max",
+   "family": "ban_checksum",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "default",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "17c7c34c4d4f23576d53384dead9feb531598e9038c3edd30221c0e4b88bc584",
+     "rule_sha256": "cb71419fd84d472da989c56800af74d1e6c41a8eb1b24b509480cbef68afc0d8",
+     "templates_sha256": "afb846b005473aef1bdad5cada4c3d69c9c58b103c42f94a1461fe8010566119",
+     "sampler_sha256": "f8c22f4ea1ee9852c534961f9b12cc6035fff9dbd7756ebb1fc0a00a3a88a1f0",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-12-17T19-11-53-00-00_minguo-year-admincalc-2026Q4-public_2Ft4yMPtpsZakhyipemhBo.eval",
+   "log_sha256": "eaf38f7d1c69de2200e8b4ea5e635feb7822137666b7af24593dce0050b953a9",
+   "log_status": "success",
+   "run_id": "EiJbWVU3Xg2JWmnttq5A6H",
+   "created": "2026-12-17T19:11:53+00:00",
+   "model": "openai-api/opencode/deepseek-v4.1-flash",
+   "evaluation_target": "deepseek-v4.1-flash-1214@api@opencode@max",
+   "family": "minguo_year",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "default",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "43b3dcd030f96b3f7c9a515fbefca953939cc3535754cbe04b21dbb800733d1a",
+     "rule_sha256": "b9aedf98520d5c9bea8ef55ae4a2c2a84557d99bf80c72d8e2c1647d2bbc36f5",
+     "templates_sha256": "918d0ae40a90bef622fa52aecf294ce6def01ba569d6314751dda944889b3937",
+     "sampler_sha256": "8aaf5a9a31ad5a777db08c335fada82b0303a677e98fb5af939a303483dd7817",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-12-18T02-26-32-00-00_ban-checksum-admincalc-2026Q4-public_6HiFKwexxcAKaG7iJaruJz.eval",
+   "log_sha256": "fd61934ca3d9dba01d843c2678423a5e5e7077c9d0f19a3ed3c7ded211f7870d",
+   "log_status": "success",
+   "run_id": "EWxifuumqwwGS6h65ce3Z6",
+   "created": "2026-12-18T02:26:32+00:00",
+   "model": "openai-api/openrouter/recursive/flint-v1.1:free",
+   "evaluation_target": "flint-1.1@api@openrouter-free@max",
+   "family": "ban_checksum",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "max_openrouter",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "17c7c34c4d4f23576d53384dead9feb531598e9038c3edd30221c0e4b88bc584",
+     "rule_sha256": "cb71419fd84d472da989c56800af74d1e6c41a8eb1b24b509480cbef68afc0d8",
+     "templates_sha256": "afb846b005473aef1bdad5cada4c3d69c9c58b103c42f94a1461fe8010566119",
+     "sampler_sha256": "f8c22f4ea1ee9852c534961f9b12cc6035fff9dbd7756ebb1fc0a00a3a88a1f0",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-12-18T04-51-53-00-00_minguo-year-admincalc-2026Q4-public_7wtUrpWztxwgUY8sskNNY5.eval",
+   "log_sha256": "43a23925a7cad34a696329d15c52450f41eb532ff8131cfdb827c3708d3fa18d",
+   "log_status": "success",
+   "run_id": "kBwkMMVuduEgasPSpzb9Js",
+   "created": "2026-12-18T04:51:53+00:00",
+   "model": "openai-api/openrouter/recursive/flint-v1.1:free",
+   "evaluation_target": "flint-1.1@api@openrouter-free@max",
+   "family": "minguo_year",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "max_openrouter",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "43b3dcd030f96b3f7c9a515fbefca953939cc3535754cbe04b21dbb800733d1a",
+     "rule_sha256": "b9aedf98520d5c9bea8ef55ae4a2c2a84557d99bf80c72d8e2c1647d2bbc36f5",
+     "templates_sha256": "918d0ae40a90bef622fa52aecf294ce6def01ba569d6314751dda944889b3937",
+     "sampler_sha256": "8aaf5a9a31ad5a777db08c335fada82b0303a677e98fb5af939a303483dd7817",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
   }
  ]
 }

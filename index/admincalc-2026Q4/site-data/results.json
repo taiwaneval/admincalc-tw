@@ -340,6 +340,162 @@
    "public_private_gap": null
   },
   {
+   "target": "deepseek-v4.1-flash-1214@api@opencode@max",
+   "model": "deepseek-v4.1-flash-1214",
+   "quantization": "api",
+   "hardware": "opencode",
+   "answer_mode": "max",
+   "is_fake": false,
+   "splits": {
+    "public": {
+     "score": 0.8300000000000001,
+     "status": "ok",
+     "reason": null,
+     "control_pass": null,
+     "n_control": 0,
+     "family_scores": {
+      "ban_checksum": 0.66,
+      "minguo_year": 1.0
+     },
+     "runs": [
+      {
+       "family": "ban_checksum",
+       "n": 100,
+       "expected_n": 100,
+       "correct": 66,
+       "n_scored": 100,
+       "correct_scored": 66,
+       "accuracy": 0.66,
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "by_branch": {
+        "C1": {
+         "correct": 4,
+         "n": 10,
+         "accuracy": 0.4,
+         "control": false
+        },
+        "C2": {
+         "correct": 4,
+         "n": 10,
+         "accuracy": 0.4,
+         "control": false
+        },
+        "L1": {
+         "correct": 7,
+         "n": 15,
+         "accuracy": 0.4666666666666667,
+         "control": false
+        },
+        "L2": {
+         "correct": 14,
+         "n": 15,
+         "accuracy": 0.9333333333333333,
+         "control": false
+        },
+        "V1": {
+         "correct": 8,
+         "n": 8,
+         "accuracy": 1.0,
+         "control": false
+        },
+        "V2": {
+         "correct": 1,
+         "n": 7,
+         "accuracy": 0.14285714285714285,
+         "control": false
+        },
+        "V3": {
+         "correct": 13,
+         "n": 13,
+         "accuracy": 1.0,
+         "control": false
+        },
+        "V4": {
+         "correct": 4,
+         "n": 5,
+         "accuracy": 0.8,
+         "control": false
+        },
+        "V5": {
+         "correct": 1,
+         "n": 5,
+         "accuracy": 0.2,
+         "control": false
+        },
+        "V6": {
+         "correct": 10,
+         "n": 12,
+         "accuracy": 0.8333333333333334,
+         "control": false
+        }
+       },
+       "log_file": "2026-12-17T17-44-03-00-00_ban-checksum-admincalc-2026Q4-public_iZuZq5FMRTRz3EXpnqba9x.eval",
+       "log_sha256": "b2f8cbeb93f7738f67957aed2173ee737fec14e1aa4885edac32cbcfb8b23144",
+       "run_id": "ccDWoa5Fh9LoiV8N96mj4R",
+       "model": "openai-api/opencode/deepseek-v4.1-flash",
+       "fake": null,
+       "log_path": "eval/logs/admincalc-2026Q4/2026-12-17T17-44-03-00-00_ban-checksum-admincalc-2026Q4-public_iZuZq5FMRTRz3EXpnqba9x.eval",
+       "log_withheld": false,
+       "evaluated_at": "2026-12-17T17:44:03+00:00",
+       "stale": false,
+       "stale_fields": []
+      },
+      {
+       "family": "minguo_year",
+       "n": 100,
+       "expected_n": 100,
+       "correct": 100,
+       "n_scored": 100,
+       "correct_scored": 100,
+       "accuracy": 1.0,
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "by_branch": {
+        "D1": {
+         "correct": 30,
+         "n": 30,
+         "accuracy": 1.0,
+         "control": false
+        },
+        "Y1": {
+         "correct": 40,
+         "n": 40,
+         "accuracy": 1.0,
+         "control": false
+        },
+        "Y2": {
+         "correct": 30,
+         "n": 30,
+         "accuracy": 1.0,
+         "control": false
+        }
+       },
+       "log_file": "2026-12-17T19-11-53-00-00_minguo-year-admincalc-2026Q4-public_2Ft4yMPtpsZakhyipemhBo.eval",
+       "log_sha256": "eaf38f7d1c69de2200e8b4ea5e635feb7822137666b7af24593dce0050b953a9",
+       "run_id": "EiJbWVU3Xg2JWmnttq5A6H",
+       "model": "openai-api/opencode/deepseek-v4.1-flash",
+       "fake": null,
+       "log_path": "eval/logs/admincalc-2026Q4/2026-12-17T19-11-53-00-00_minguo-year-admincalc-2026Q4-public_2Ft4yMPtpsZakhyipemhBo.eval",
+       "log_withheld": false,
+       "evaluated_at": "2026-12-17T19:11:53+00:00",
+       "stale": false,
+       "stale_fields": []
+      }
+     ]
+    }
+   },
+   "public_private_gap": null
+  },
+  {
    "target": "deepseek-v4.1-flash@api@opencode@max",
    "model": "deepseek-v4.1-flash",
    "quantization": "api",
@@ -1111,6 +1267,162 @@
        "log_path": "eval/logs/admincalc-2026Q4/2026-11-16T09-36-54-00-00_minguo-year-admincalc-2026Q4-public_epbPECdwd8926vnVUCe8kN.eval",
        "log_withheld": false,
        "evaluated_at": "2026-11-16T09:36:54+00:00",
+       "stale": false,
+       "stale_fields": []
+      }
+     ]
+    }
+   },
+   "public_private_gap": null
+  },
+  {
+   "target": "flint-1.1@api@openrouter-free@max",
+   "model": "flint-1.1",
+   "quantization": "api",
+   "hardware": "openrouter-free",
+   "answer_mode": "max",
+   "is_fake": false,
+   "splits": {
+    "public": {
+     "score": 0.44499999999999995,
+     "status": "ok",
+     "reason": null,
+     "control_pass": null,
+     "n_control": 0,
+     "family_scores": {
+      "ban_checksum": 0.29,
+      "minguo_year": 0.6
+     },
+     "runs": [
+      {
+       "family": "ban_checksum",
+       "n": 100,
+       "expected_n": 100,
+       "correct": 29,
+       "n_scored": 100,
+       "correct_scored": 29,
+       "accuracy": 0.29,
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "by_branch": {
+        "C1": {
+         "correct": 1,
+         "n": 10,
+         "accuracy": 0.1,
+         "control": false
+        },
+        "C2": {
+         "correct": 3,
+         "n": 10,
+         "accuracy": 0.3,
+         "control": false
+        },
+        "L1": {
+         "correct": 1,
+         "n": 15,
+         "accuracy": 0.06666666666666667,
+         "control": false
+        },
+        "L2": {
+         "correct": 5,
+         "n": 15,
+         "accuracy": 0.3333333333333333,
+         "control": false
+        },
+        "V1": {
+         "correct": 3,
+         "n": 8,
+         "accuracy": 0.375,
+         "control": false
+        },
+        "V2": {
+         "correct": 3,
+         "n": 7,
+         "accuracy": 0.42857142857142855,
+         "control": false
+        },
+        "V3": {
+         "correct": 5,
+         "n": 13,
+         "accuracy": 0.38461538461538464,
+         "control": false
+        },
+        "V4": {
+         "correct": 0,
+         "n": 5,
+         "accuracy": 0.0,
+         "control": false
+        },
+        "V5": {
+         "correct": 2,
+         "n": 5,
+         "accuracy": 0.4,
+         "control": false
+        },
+        "V6": {
+         "correct": 6,
+         "n": 12,
+         "accuracy": 0.5,
+         "control": false
+        }
+       },
+       "log_file": "2026-12-18T02-26-32-00-00_ban-checksum-admincalc-2026Q4-public_6HiFKwexxcAKaG7iJaruJz.eval",
+       "log_sha256": "fd61934ca3d9dba01d843c2678423a5e5e7077c9d0f19a3ed3c7ded211f7870d",
+       "run_id": "EWxifuumqwwGS6h65ce3Z6",
+       "model": "openai-api/openrouter/recursive/flint-v1.1:free",
+       "fake": null,
+       "log_path": "eval/logs/admincalc-2026Q4/2026-12-18T02-26-32-00-00_ban-checksum-admincalc-2026Q4-public_6HiFKwexxcAKaG7iJaruJz.eval",
+       "log_withheld": false,
+       "evaluated_at": "2026-12-18T02:26:32+00:00",
+       "stale": false,
+       "stale_fields": []
+      },
+      {
+       "family": "minguo_year",
+       "n": 100,
+       "expected_n": 100,
+       "correct": 60,
+       "n_scored": 100,
+       "correct_scored": 60,
+       "accuracy": 0.6,
+       "n_control": 0,
+       "correct_control": 0,
+       "control_pass": null,
+       "complete": true,
+       "tier": 1,
+       "answer_mode": "direct",
+       "by_branch": {
+        "D1": {
+         "correct": 16,
+         "n": 30,
+         "accuracy": 0.5333333333333333,
+         "control": false
+        },
+        "Y1": {
+         "correct": 23,
+         "n": 40,
+         "accuracy": 0.575,
+         "control": false
+        },
+        "Y2": {
+         "correct": 21,
+         "n": 30,
+         "accuracy": 0.7,
+         "control": false
+        }
+       },
+       "log_file": "2026-12-18T04-51-53-00-00_minguo-year-admincalc-2026Q4-public_7wtUrpWztxwgUY8sskNNY5.eval",
+       "log_sha256": "43a23925a7cad34a696329d15c52450f41eb532ff8131cfdb827c3708d3fa18d",
+       "run_id": "kBwkMMVuduEgasPSpzb9Js",
+       "model": "openai-api/openrouter/recursive/flint-v1.1:free",
+       "fake": null,
+       "log_path": "eval/logs/admincalc-2026Q4/2026-12-18T04-51-53-00-00_minguo-year-admincalc-2026Q4-public_7wtUrpWztxwgUY8sskNNY5.eval",
+       "log_withheld": false,
+       "evaluated_at": "2026-12-18T04:51:53+00:00",
        "stale": false,
        "stale_fields": []
       }
