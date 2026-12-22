@@ -1016,6 +1016,56 @@
     }
    ],
    "n_items": 100
+  },
+  {
+   "log_file": "2026-12-22T10-50-50-00-00_ban-checksum-admincalc-2026Q4-public_GhKy3oasGHUJnBbtkeHuTY.eval",
+   "log_sha256": "38412f38ed2ccf0c3f5c86f6b78089bcab88a2ad85b19ff96e69ce0a353961ba",
+   "log_status": "success",
+   "run_id": "m9NpYv3s9dGnUTrAexnrM6",
+   "created": "2026-12-22T10:50:50+00:00",
+   "model": "openai-api/llamacpp/muse-glimmer-1.5",
+   "evaluation_target": "muse-glimmer-1.5@q4_k-gguf@colab-l4@max",
+   "family": "ban_checksum",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "default",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "17c7c34c4d4f23576d53384dead9feb531598e9038c3edd30221c0e4b88bc584",
+     "rule_sha256": "cb71419fd84d472da989c56800af74d1e6c41a8eb1b24b509480cbef68afc0d8",
+     "templates_sha256": "afb846b005473aef1bdad5cada4c3d69c9c58b103c42f94a1461fe8010566119",
+     "sampler_sha256": "f8c22f4ea1ee9852c534961f9b12cc6035fff9dbd7756ebb1fc0a00a3a88a1f0",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
+  },
+  {
+   "log_file": "2026-12-22T11-06-46-00-00_minguo-year-admincalc-2026Q4-public_j5S3kH8cRjdgudD7gVNo5f.eval",
+   "log_sha256": "25f8331c36c854be6ecbb3acfd9c4132576e1e937a13c4c51a4e2afa4dd2243a",
+   "log_status": "success",
+   "run_id": "LMqPZ7i8bK5JsGKGNTrCwt",
+   "created": "2026-12-22T11:06:46+00:00",
+   "model": "openai-api/llamacpp/muse-glimmer-1.5",
+   "evaluation_target": "muse-glimmer-1.5@q4_k-gguf@colab-l4@max",
+   "family": "minguo_year",
+   "split": "public",
+   "answer_mode": "direct",
+   "thinking": "default",
+   "fake": null,
+   "versions": [
+    {
+     "family_version": "0.1.1",
+     "spec_sha256": "43b3dcd030f96b3f7c9a515fbefca953939cc3535754cbe04b21dbb800733d1a",
+     "rule_sha256": "b9aedf98520d5c9bea8ef55ae4a2c2a84557d99bf80c72d8e2c1647d2bbc36f5",
+     "templates_sha256": "918d0ae40a90bef622fa52aecf294ce6def01ba569d6314751dda944889b3937",
+     "sampler_sha256": "8aaf5a9a31ad5a777db08c335fada82b0303a677e98fb5af939a303483dd7817",
+     "generator_version": "0.6.0"
+    }
+   ],
+   "n_items": 100
   }
  ]
 }
